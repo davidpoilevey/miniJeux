@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/miniJeux/static/css/main.d06e182d.css",
-    "main.js": "/miniJeux/static/js/main.23c96cab.js",
+    "main.css": "/miniJeux/static/css/main.af3715f3.css",
+    "main.js": "/miniJeux/static/js/main.9143c5e7.js",
     "static/js/1591.6f6b82b8.chunk.js": "/miniJeux/static/js/1591.6f6b82b8.chunk.js",
     "static/css/9501.ab6a541a.chunk.css": "/miniJeux/static/css/9501.ab6a541a.chunk.css",
     "static/js/9501.f7523411.chunk.js": "/miniJeux/static/js/9501.f7523411.chunk.js",
@@ -9,6 +9,10 @@
     "static/js/4729.941ed940.chunk.js": "/miniJeux/static/js/4729.941ed940.chunk.js",
     "static/js/8183.46505e2c.chunk.js": "/miniJeux/static/js/8183.46505e2c.chunk.js",
     "static/js/7144.1b0b6f5f.chunk.js": "/miniJeux/static/js/7144.1b0b6f5f.chunk.js",
+    "static/css/965.4a5c4060.chunk.css": "/miniJeux/static/css/965.4a5c4060.chunk.css",
+    "static/js/965.a130e41a.chunk.js": "/miniJeux/static/js/965.a130e41a.chunk.js",
+    "static/css/9427.f0fa831a.chunk.css": "/miniJeux/static/css/9427.f0fa831a.chunk.css",
+    "static/js/9427.9e71a4f0.chunk.js": "/miniJeux/static/js/9427.9e71a4f0.chunk.js",
     "static/js/7549.d1be88aa.chunk.js": "/miniJeux/static/js/7549.d1be88aa.chunk.js",
     "static/js/8609.05124bde.chunk.js": "/miniJeux/static/js/8609.05124bde.chunk.js",
     "static/js/3119.1ef61a72.chunk.js": "/miniJeux/static/js/3119.1ef61a72.chunk.js",
@@ -186,6 +190,7 @@
     "static/media/porteWC2.png": "/miniJeux/static/media/porteWC2.ea197c5a1528702449b1.png",
     "static/media/marche.mp3": "/miniJeux/static/media/marche.c5ef7cd4bbc0799359a7.mp3",
     "static/media/serpent.jpg": "/miniJeux/static/media/serpent.9cb6776525603a90b333.jpg",
+    "static/media/plan.webp": "/miniJeux/static/media/plan.81429c20e22f304487d6.webp",
     "static/media/gazeuse2.gif": "/miniJeux/static/media/gazeuse2.1321dbbfa9aeb2b3c238.gif",
     "static/media/kaboum.gif": "/miniJeux/static/media/kaboum.82728983bd5e50a65357.gif",
     "static/media/voitures.png": "/miniJeux/static/media/voitures.b05cf2f5b5fb9fc774de.png",
@@ -664,8 +669,8 @@
     "index.html": "/miniJeux/index.html",
     "static/media/sonPet4.mp3": "/miniJeux/static/media/sonPet4.b3530edd2fe95e48aec6.mp3",
     "static/media/sonPet5.mp3": "/miniJeux/static/media/sonPet5.b3530edd2fe95e48aec6.mp3",
-    "main.d06e182d.css.map": "/miniJeux/static/css/main.d06e182d.css.map",
-    "main.23c96cab.js.map": "/miniJeux/static/js/main.23c96cab.js.map",
+    "main.af3715f3.css.map": "/miniJeux/static/css/main.af3715f3.css.map",
+    "main.9143c5e7.js.map": "/miniJeux/static/js/main.9143c5e7.js.map",
     "1591.6f6b82b8.chunk.js.map": "/miniJeux/static/js/1591.6f6b82b8.chunk.js.map",
     "9501.ab6a541a.chunk.css.map": "/miniJeux/static/css/9501.ab6a541a.chunk.css.map",
     "9501.f7523411.chunk.js.map": "/miniJeux/static/js/9501.f7523411.chunk.js.map",
@@ -673,6 +678,10 @@
     "4729.941ed940.chunk.js.map": "/miniJeux/static/js/4729.941ed940.chunk.js.map",
     "8183.46505e2c.chunk.js.map": "/miniJeux/static/js/8183.46505e2c.chunk.js.map",
     "7144.1b0b6f5f.chunk.js.map": "/miniJeux/static/js/7144.1b0b6f5f.chunk.js.map",
+    "965.4a5c4060.chunk.css.map": "/miniJeux/static/css/965.4a5c4060.chunk.css.map",
+    "965.a130e41a.chunk.js.map": "/miniJeux/static/js/965.a130e41a.chunk.js.map",
+    "9427.f0fa831a.chunk.css.map": "/miniJeux/static/css/9427.f0fa831a.chunk.css.map",
+    "9427.9e71a4f0.chunk.js.map": "/miniJeux/static/js/9427.9e71a4f0.chunk.js.map",
     "7549.d1be88aa.chunk.js.map": "/miniJeux/static/js/7549.d1be88aa.chunk.js.map",
     "8609.05124bde.chunk.js.map": "/miniJeux/static/js/8609.05124bde.chunk.js.map",
     "3119.1ef61a72.chunk.js.map": "/miniJeux/static/js/3119.1ef61a72.chunk.js.map",
@@ -835,7 +844,7 @@
     "6392.71f86ada.chunk.js.map": "/miniJeux/static/js/6392.71f86ada.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d06e182d.css",
-    "static/js/main.23c96cab.js"
+    "static/css/main.af3715f3.css",
+    "static/js/main.9143c5e7.js"
   ]
 }
